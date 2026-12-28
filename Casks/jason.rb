@@ -1,6 +1,6 @@
 cask "jason" do
-  version "0.53.3"
-  sha256 "9f7a31bcd061cbbdd241f3b43329fe2d4925a8d3239a12e42694ddc404577270"
+  version "0.53.4"
+  sha256 "c78aaecddd7fdc6554abf95c92475dd600beb37dbb8480cc437fa9a7133904ad"
 
   url "https://get.jasonharness.ai/releases/download/v#{version}/jason-desktop-macos-arm64.zip"
   name "Jason"
